@@ -6,9 +6,9 @@ import { BrowserRouter as Router } from 'react-router-dom';
 import 'unfonts.css';
 
 import App from './app.tsx';
-import './index.scss';
+import './index.css';
 
-ReactGA.initialize('G-E48LPPQFMR');
+// ReactGA.initialize('G-E48LPPQFMR');
 
 // biome-ignore lint/style/noNonNullAssertion: <explanation>
 ReactDOM.createRoot(document.querySelector('#root')!).render(

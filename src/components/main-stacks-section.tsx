@@ -14,12 +14,12 @@ import {
 	siAirtable,
 	siApollographql,
 	siAuth0,
-	siAwsamplify,
+	// siAwsamplify,
 	siBiome,
 	siCommitlint,
 	siContentful,
 	siConventionalcommits,
-	siD3dotjs,
+	// siD3dotjs,
 	siDocker,
 	siDotenv,
 	siDrizzle,
@@ -55,7 +55,7 @@ import {
 	siSass,
 	siSemanticrelease,
 	siSemver,
-	siSonarlint,
+	// siSonarlint,
 	siStorybook,
 	siTailwindcss,
 	siTampermonkey,
@@ -128,7 +128,7 @@ export function MainStacksSection() {
 				<DevIconOriginalWithToolTip icon={FigmaOriginal} size={iconSize} label={'Figma'} />
 				<DevIconWithToolTip icon={siGoogleanalytics} size={iconSize} />
 				<DevIconWithToolTip icon={siAuth0} size={iconSize} />
-				<DevIconWithToolTip icon={siAwsamplify} size={iconSize} />
+				{/*<DevIconWithToolTip icon={siAwsamplify} size={iconSize} />*/}
 
 				{/* <DevIconWithToolTip icon={siServerless} size={iconSize} /> */}
 				{/* <DevIconWithToolTip icon={siSst} size={iconSize} /> */}
@@ -175,7 +175,7 @@ export function MainStacksSection() {
 				<DevIconWithToolTip icon={siTailwindcss} size={iconSize} />
 				<DevIconWithToolTip icon={siSass} size={iconSize} />
 
-				<DevIconWithToolTip icon={siD3dotjs} size={iconSize} />
+				{/*<DevIconWithToolTip icon={siD3dotjs} size={iconSize} />*/}
 				{/* <DevIconWithToolTip icon={siSvg} size={iconSize} /> */}
 
 				<DevIconWithToolTip icon={siGraphql} size={iconSize} />
@@ -202,7 +202,7 @@ export function MainStacksSection() {
 				<DevIconWithToolTip icon={siCommitlint} size={iconSize} />
 				<DevIconWithToolTip icon={siConventionalcommits} size={iconSize} />
 				<DevIconWithToolTip icon={siSemver} size={iconSize} />
-				<DevIconWithToolTip icon={siSonarlint} size={iconSize} />
+				{/*<DevIconWithToolTip icon={siSonarlint} size={iconSize} />*/}
 				<DevIconWithToolTip icon={siGit} size={iconSize} />
 				<DevIconWithToolTip icon={siPrecommit} size={iconSize} />
 				<DevIconWithToolTip icon={siLighthouse} size={iconSize} />
