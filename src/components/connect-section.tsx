@@ -1,21 +1,22 @@
-import { siDevdotto, siLinkedin, siTwitter, siUpwork } from "simple-icons";
-import { social, type SocialType } from "../constants";
-import { DevIconWithToolTip } from "./dev-icon.tsx";
-import { PersonalLink } from "./personal-link.tsx";
+import { siDevdotto, siLinkedin, siTwitter, siUpwork } from 'simple-icons';
+
+import { type SocialType, social } from '../constants';
+import { DevIconWithToolTip } from './dev-icon.tsx';
+import { PersonalLink } from './personal-link.tsx';
 
 export function ConnectSection() {
 	return (
-		<section className="flex gap-4 flex-wrap items-center lead">
+		<section className='flex gap-4 flex-wrap items-center lead'>
 			<span>Connect:</span>
 			{Object.entries(social).map(([label, url]) => {
 				switch (label as SocialType) {
-					case "Twitter": {
+					case 'Twitter': {
 						return (
-							<PersonalLink key={url} target="_blank" href={url}>
+							<PersonalLink key={url} target='_blank' href={url}>
 								<DevIconWithToolTip
 									tooltipStyle={{
 										backgroundColor: `#${siTwitter.hex}`,
-										color: "#fff",
+										color: '#fff'
 									}}
 									size={30}
 									icon={siTwitter}
@@ -24,45 +25,45 @@ export function ConnectSection() {
 						);
 					}
 
-					case "LinkedIn": {
+					case 'LinkedIn': {
 						return (
-							<PersonalLink key={url} className="text-[#0A66C2]" target="_blank" href={url}>
+							<PersonalLink key={url} className='text-[#0A66C2]' target='_blank' href={url}>
 								<DevIconWithToolTip
 									size={30}
 									icon={siLinkedin}
 									tooltipStyle={{
 										backgroundColor: `#${siLinkedin.hex}`,
-										color: "#fff",
+										color: '#fff'
 									}}
 								/>
 							</PersonalLink>
 						);
 					}
 
-					case "Upwork": {
+					case 'Upwork': {
 						return (
-							<PersonalLink key={url} target="_blank" href={url}>
+							<PersonalLink key={url} target='_blank' href={url}>
 								<DevIconWithToolTip
 									size={30}
 									icon={siUpwork}
 									tooltipStyle={{
 										backgroundColor: `#${siUpwork.hex}`,
-										color: "#000",
+										color: '#000'
 									}}
 								/>
 							</PersonalLink>
 						);
 					}
 
-					case "Dev.To": {
+					case 'Dev.To': {
 						return (
-							<PersonalLink key={url} target="_blank" href={url}>
+							<PersonalLink key={url} target='_blank' href={url}>
 								<DevIconWithToolTip
 									size={30}
 									icon={siDevdotto}
 									tooltipStyle={{
 										backgroundColor: `#${siDevdotto.hex}`,
-										color: "#fff",
+										color: '#fff'
 									}}
 								/>
 							</PersonalLink>
@@ -71,7 +72,7 @@ export function ConnectSection() {
 
 					default: {
 						return (
-							<PersonalLink key={url} target="_blank" href={url}>
+							<PersonalLink key={url} target='_blank' href={url}>
 								{label}
 							</PersonalLink>
 						);

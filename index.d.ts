@@ -1,2 +1,2 @@
-declare module "*";
-declare module "react-obfuscate";
+declare module '*';
+declare module 'react-obfuscate';

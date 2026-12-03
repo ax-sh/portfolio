@@ -1,4 +1,16 @@
 import {
+	AnacondaOriginal,
+	BunOriginal,
+	FigmaOriginal,
+	GithubactionsOriginal,
+	NotionOriginal,
+	SqlitePlainWordmark,
+	VitejsOriginal,
+	VitestOriginal,
+	WebstormOriginal
+} from 'devicons-react';
+import { Tooltip } from 'react-tooltip';
+import {
 	siAirtable,
 	siApollographql,
 	siAuth0,
@@ -52,36 +64,32 @@ import {
 	siVitest,
 	siXo,
 	siZapier,
-	siZod,
+	siZod
 	// siHomebrew,
 	// siHtml5,
 	// siCss3,
 	// siIterm2,
 	// siJavascript,
-} from "simple-icons";
-import { DevIconWithToolTip } from "./dev-icon";
-import { StacksSection } from "./stacks-section.tsx";
-import {
-	VitejsOriginal,
-	VitestOriginal,
-	NotionOriginal,
-	SqlitePlainWordmark,
-	WebstormOriginal,
-	GithubactionsOriginal,
-	FigmaOriginal,
-	BunOriginal,
-	AnacondaOriginal,
-} from "devicons-react";
+} from 'simple-icons';
 
-import { Tooltip } from "react-tooltip";
+import { DevIconWithToolTip } from './dev-icon';
+import { StacksSection } from './stacks-section.tsx';
 
-function DevIconOriginalWithToolTip({ icon, size, label }: { size: number; icon: any; label: string }) {
+function DevIconOriginalWithToolTip({
+	icon,
+	size,
+	label
+}: {
+	size: number;
+	icon: any;
+	label: string;
+}) {
 	const Comp = icon;
 	const tooltipStyle = {};
 	const id = `${label}`;
 	return (
 		<>
-			<span className="cursor-pointer" data-tooltip-id={id}>
+			<span className='cursor-pointer' data-tooltip-id={id}>
 				<Comp size={size} />
 			</span>
 			<Tooltip style={tooltipStyle} id={id}>
@@ -94,16 +102,16 @@ function DevIconOriginalWithToolTip({ icon, size, label }: { size: number; icon:
 export function MainStacksSection() {
 	const iconSize = 24;
 	return (
-		<section className="flex flex-col gap-8 py-8 text-dark-fg">
-			<StacksSection label="Skills">
+		<section className='flex flex-col gap-8 py-8 text-dark-fg'>
+			<StacksSection label='Skills'>
 				{/* <DevIconWithToolTip icon={siIterm2} size={iconSize} /> */}
 
-				<DevIconOriginalWithToolTip label={"Vite"} icon={VitejsOriginal} size={iconSize} />
-				<DevIconOriginalWithToolTip label={"Vitest"} icon={VitestOriginal} size={iconSize} />
-				<DevIconOriginalWithToolTip label={"Bun"} icon={BunOriginal} size={iconSize} />
-				<DevIconOriginalWithToolTip label={"Notion"} icon={NotionOriginal} size={iconSize} />
-				<DevIconOriginalWithToolTip label={"Anaconda"} icon={AnacondaOriginal} size={iconSize} />
-				<DevIconOriginalWithToolTip label={"Webstorm"} icon={WebstormOriginal} size={iconSize} />
+				<DevIconOriginalWithToolTip label={'Vite'} icon={VitejsOriginal} size={iconSize} />
+				<DevIconOriginalWithToolTip label={'Vitest'} icon={VitestOriginal} size={iconSize} />
+				<DevIconOriginalWithToolTip label={'Bun'} icon={BunOriginal} size={iconSize} />
+				<DevIconOriginalWithToolTip label={'Notion'} icon={NotionOriginal} size={iconSize} />
+				<DevIconOriginalWithToolTip label={'Anaconda'} icon={AnacondaOriginal} size={iconSize} />
+				<DevIconOriginalWithToolTip label={'Webstorm'} icon={WebstormOriginal} size={iconSize} />
 
 				{/* <DevIconWithToolTip icon={siHomebrew} size={iconSize} /> */}
 				{/*<DevIconWithToolTip icon={siVite} size={iconSize} />*/}
@@ -117,7 +125,7 @@ export function MainStacksSection() {
 				{/* <DevIconWithToolTip icon={siYarn} size={iconSize} /> */}
 
 				{/* <DevIconWithToolTip icon={siAnsible} size={iconSize} /> */}
-				<DevIconOriginalWithToolTip icon={FigmaOriginal} size={iconSize} label={"Figma"} />
+				<DevIconOriginalWithToolTip icon={FigmaOriginal} size={iconSize} label={'Figma'} />
 				<DevIconWithToolTip icon={siGoogleanalytics} size={iconSize} />
 				<DevIconWithToolTip icon={siAuth0} size={iconSize} />
 				<DevIconWithToolTip icon={siAwsamplify} size={iconSize} />
@@ -147,7 +155,7 @@ export function MainStacksSection() {
 				{/* <DevIconWithToolTip icon={siJupyter} size={iconSize} /> */}
 				{/* <DevIconWithToolTip icon={siStreamlit} size={iconSize} /> */}
 			</StacksSection>
-			<StacksSection label="Frontend">
+			<StacksSection label='Frontend'>
 				<DevIconWithToolTip icon={siTypescript} size={iconSize} />
 				{/* <DevIconWithToolTip icon={siJavascript} size={iconSize} /> */}
 				<DevIconWithToolTip icon={siZod} size={iconSize} />
@@ -175,13 +183,17 @@ export function MainStacksSection() {
 				<DevIconWithToolTip icon={siApollographql} size={iconSize} />
 				<DevIconWithToolTip icon={siGreensock} size={iconSize} />
 			</StacksSection>
-			<StacksSection label="Backend">
+			<StacksSection label='Backend'>
 				<DevIconWithToolTip icon={siPrisma} size={iconSize} />
 				<DevIconWithToolTip icon={siPocketbase} size={iconSize} />
 				<DevIconWithToolTip icon={siMongodb} size={iconSize} />
 				<DevIconWithToolTip icon={siDrizzle} size={iconSize} />
-				<DevIconOriginalWithToolTip icon={GithubactionsOriginal} size={iconSize} label={"GitHub Actions"} />
-				<DevIconOriginalWithToolTip icon={SqlitePlainWordmark} size={iconSize} label={"Sqlite"} />
+				<DevIconOriginalWithToolTip
+					icon={GithubactionsOriginal}
+					size={iconSize}
+					label={'GitHub Actions'}
+				/>
+				<DevIconOriginalWithToolTip icon={SqlitePlainWordmark} size={iconSize} label={'Sqlite'} />
 				<DevIconWithToolTip icon={siFirebase} size={iconSize} />
 			</StacksSection>
 			<section className="flex items-center flex-wrap gap-2 before:content-['Code_Quality:'] ">

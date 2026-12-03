@@ -1,16 +1,16 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen } from '@testing-library/react';
 
-import { StacksSection } from "./stacks-section";
+import { StacksSection } from './stacks-section';
 
 describe(StacksSection.name, () => {
-	it("Should render", () => {
+	it('Should render', () => {
 		render(
 			<main>
-				<StacksSection label="foo">child</StacksSection>
+				<StacksSection label='foo'>child</StacksSection>
 			</main>
 		);
 		expect.hasAssertions();
-		const main = screen.getByRole("main");
+		const main = screen.getByRole('main');
 		expect(main).toBeDefined();
 		// const o = within(main);
 	});
